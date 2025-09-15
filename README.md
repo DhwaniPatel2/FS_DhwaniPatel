@@ -127,6 +127,5 @@ CommUte isn’t just a ride-sharing app – it’s a **student-focused ecosystem
 - 🚀 **Scalable with real-world integrations**  
 
 ---
-
-## 📂 Repository Structure  
+ 
 
