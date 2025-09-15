@@ -76,7 +76,45 @@ Steps:
 | **External APIs** | Uber, Ola, Rapido, CampusRide |
 
 ---
+```
+FUNCTION main():
+    userLogin()
+    enterPreferences()
+    rideMatch()
 
+FUNCTION userLogin():
+    authenticate student
+    generate anonymous username
+
+FUNCTION enterPreferences():
+    input home, campus, gender, mode, schedule
+
+FUNCTION rideMatch():
+    search for matching students
+    IF match found:
+        startChat()
+        liveTracking()
+        rewardSystem()
+    ELSE:
+        suggestExternalOptions()
+
+FUNCTION startChat():
+    secure encrypted chat between matched students
+
+FUNCTION liveTracking():
+    enable GPS + SOS
+    on ride completion → rewardSystem()
+
+FUNCTION rewardSystem():
+    add reward points
+    IF threshold reached:
+        issue discount coupon
+
+FUNCTION suggestExternalOptions():
+    fetch rides from Uber, Ola, Rapido
+    display options to user
+
+```
 
 ## 🎯 Why CommUte?  
 
