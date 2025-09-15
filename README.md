@@ -77,6 +77,8 @@ Steps:
 
 ---
 ```
+##Pseudo-code
+
 FUNCTION main():
     userLogin()
     enterPreferences()
