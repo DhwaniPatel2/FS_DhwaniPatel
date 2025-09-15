@@ -48,7 +48,7 @@ Core principles: **🔒 Safety | 🕶 Anonymity | ⚡ Flexibility | 🌱 Sustain
 - 🗄 **MongoDB + Redis**  
 - 🚖 **External APIs: Uber, Ola, Rapido, CampusRide**  
 
-<img width="2048" height="2048" alt="Gemini_Generated_Image_r4oyhwr4oyhwr4oy" src="https://github.com/user-attachments/assets/5c15bf19-4b3b-472d-9726-6fa5f1ad36c6" /># 🚗 CommUte – Student Commute Optimizer  <!-- Opti
+<img width="2048" height="2048" alt="Gemini_Generated_Image_r4oyhwr4oyhwr4oy" src="https://github.com/user-attachments/assets/5c15bf19-4b3b-472d-9726-6fa5f1ad36c6" /># 🚗 CommUte – Student Commute Optimizer
 ---
 
 ### 👥 Non-Technical Workflow  
